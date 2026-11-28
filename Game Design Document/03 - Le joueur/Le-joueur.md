@@ -30,6 +30,6 @@ Après un millénaire de sommeil léthargique, trois esprits, vierges de tout so
 
 3 : [\[WIP\] Le prototype de l'Axiome de Création](WIP-Le-prototype-de-l'Axiome-de-Création)
 
-![e993c4e0-4e54-4634-80d0-341e6cb6dd08.png](../00-attachments/5046288/11075777.png)![8d5891fd-0566-4344-accb-60efea74991c.png](../00-attachments/5046288/11075784.png)
+![e993c4e0-4e54-4634-80d0-341e6cb6dd08.png](../../00-attachments/5046288/11075777.png)![8d5891fd-0566-4344-accb-60efea74991c.png](../../00-attachments/5046288/11075784.png)
 
-![image-20250928-222735.png](../00-attachments/5046288/11108577.png)
+![image-20250928-222735.png](../../00-attachments/5046288/11108577.png)

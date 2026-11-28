@@ -3,7 +3,7 @@
 > Game Design Document › [WIP] Environnement de jeu › Les monstres
 > Created by Mélodie KOUY , last modified on oct. 13, 2025
 
-![image-20250928-232659.png](../00-attachments/12681247/19431597.png)
+![image-20250928-232659.png](../../../00-attachments/12681247/19431597.png)
 
 # Paramètres Atomiques
 

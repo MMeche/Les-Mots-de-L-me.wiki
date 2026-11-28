@@ -14,9 +14,9 @@ Il s’agit de la 1re zone qu’explore notre joueur.
 
 ------------------------------------------------------------------------
 
-![image-20250927-205606.png](../00-attachments/5996637/11173972.png)![image-20250927-210230.png](../00-attachments/5996637/11108455.png)
+![image-20250927-205606.png](../../../00-attachments/5996637/11173972.png)![image-20250927-210230.png](../../../00-attachments/5996637/11108455.png)
 
-![180f40b7-c55b-430e-9e6b-07ef51fc7ec2.png](../00-attachments/5996637/13565996.png)
+![180f40b7-c55b-430e-9e6b-07ef51fc7ec2.png](../../../00-attachments/5996637/13565996.png)
 
 # \[WIP\] Assets présents
 
@@ -41,7 +41,7 @@ Par ordre de priorité
 - Particule de poussière
 - Éléments de décors variés pour embellir l’environnement
 
-![image-20250930-143742.png](../00-attachments/5996637/12550160.png)
+![image-20250930-143742.png](../../../00-attachments/5996637/12550160.png)
 
 ## Stèles dans l’ordre narratif
 

@@ -10,7 +10,7 @@ Depuis, elle est devenue l'île sur laquelle se trouve notre joueur.
 Pour en savoir plus sur la naissance de la Grande Conscience,  
 se référer à la page [Les Géants](Les-Géants)
 
-![MG-ile_geant.png](../00-attachments/10289189/10387543.png)
+![MG-ile_geant.png](../../../00-attachments/10289189/10387543.png)
 
 # Déroulement
 

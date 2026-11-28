@@ -5,11 +5,11 @@
 
 # Paramètres Atomiques
 
-![image-20251013-154730.png](../00-attachments/12681231/19431573.png)
+![image-20251013-154730.png](../../../00-attachments/12681231/19431573.png)
 
 Ennemi cracheur
 
-![image-20251111-210439.png](../00-attachments/12681231/35192838.png)
+![image-20251111-210439.png](../../../00-attachments/12681231/35192838.png)
 
 ## Narratif
 

@@ -16,7 +16,7 @@ L’ordre d’apparition des stèles ne correspond pas à l’ordre narratif : l
 
 Il est possible d’accéder aux informations des stèles déjà visitées via le [\[WIP\] Journal d'objectif](WIP-Journal-d'objectif).
 
-![image-20250927-205720.png](../00-attachments/5996596/11075652.png)![image-20251003-222923.png](../00-attachments/5996596/15892481.png)
+![image-20250927-205720.png](../../../00-attachments/5996596/11075652.png)![image-20251003-222923.png](../../../00-attachments/5996596/15892481.png)
 
 # Stèles principales
 

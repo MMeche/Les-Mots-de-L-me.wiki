@@ -11,33 +11,33 @@ L'ennemi n'a pas de tour à proprement parlé, la résolution d'un tour se fait 
 
 Les points de vie des personnages perdu en combat leurs sont retourné une fois le combat fini afin de fluidifier l'exploration.
 
-![image-20251005-152921.png](../00-attachments/3768343/16351321.png)
+![image-20251005-152921.png](../../00-attachments/3768343/16351321.png)
 
 ------------------------------------------------------------------------
 
 # Mécaniques de combat
 
-![image-20250927-204323.png](../00-attachments/3768343/11173942.png)
+![image-20250927-204323.png](../../00-attachments/3768343/11173942.png)
 
 ## Forme poétique
 
 - frogger
 
-![image-20250930-195205.png](../00-attachments/3768343/12550326.png)
+![image-20250930-195205.png](../../00-attachments/3768343/12550326.png)
 
 ### Inspiration
 
-![Everhood - Official Launch Trailer.gif](../00-attachments/3768343/14614616.gif)
+![Everhood - Official Launch Trailer.gif](../../00-attachments/3768343/14614616.gif)
 
 ## Forme narrative
 
 - god of war qte
 
-![image-20250930-195156.png](../00-attachments/3768343/12746926.png)
+![image-20250930-195156.png](../../00-attachments/3768343/12746926.png)
 
 ### Inspiration
 
-![](../00-attachments/3768343/14581891.gif)
+![](../../00-attachments/3768343/14581891.gif)
 
 Couleur des touches :
 
@@ -46,21 +46,21 @@ Couleur des touches :
 
 ## Forme argumentative
 
-![image-20250930-195231.png](../00-attachments/3768343/12550332.png)
+![image-20250930-195231.png](../../00-attachments/3768343/12550332.png)
 
 ### Inspiration
 
-![Balatro - Official Launch Trailer_1.gif](../00-attachments/3768343/14581906.gif)
+![Balatro - Official Launch Trailer_1.gif](../../00-attachments/3768343/14581906.gif)
 
 ## Forme lyrique
 
 - similitude : Osu \| fil de fer
 
-![image-20250930-195242.png](../00-attachments/3768343/12746933.png)
+![image-20250930-195242.png](../../00-attachments/3768343/12746933.png)
 
 ### Inspiration
 
-![](../00-attachments/3768343/14549088.gif)
+![](../../00-attachments/3768343/14549088.gif)
 
 ## \[WIP\] Forme expérimental
 

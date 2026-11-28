@@ -5,4 +5,4 @@
 
 # Inspiration
 
-![image-20250929-151610.png](../00-attachments/3735586/11894790.png)
+![image-20250929-151610.png](../../00-attachments/3735586/11894790.png)

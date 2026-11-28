@@ -10,7 +10,7 @@ Afin d’atteindre son objectif principal, le joueur sera amené à explorer les
 - [\[WIP\] Zone du Cœur](WIP-Zone-du-Cœur)
 - [\[WIP\] Zone de la tête](WIP-Zone-de-la-tête)
 
-![image-20250927-204537.png](../00-attachments/12550169/12550184.png)
+![image-20250927-204537.png](../../../00-attachments/12550169/12550184.png)
 
 ------------------------------------------------------------------------
 
@@ -18,4 +18,4 @@ Afin d’atteindre son objectif principal, le joueur sera amené à explorer les
 
 [https://docs.google.com/document/d/1EIcoiJ13x4WFpZbIEWT0EzqpD4mBSIQQ5q7A33r1Ikk/edit?usp=sharing](https://docs.google.com/document/d/1EIcoiJ13x4WFpZbIEWT0EzqpD4mBSIQQ5q7A33r1Ikk/edit?usp=sharing)
 
-![image-20251013-184823.png](../00-attachments/12550169/20152389.png)
+![image-20251013-184823.png](../../../00-attachments/12550169/20152389.png)
