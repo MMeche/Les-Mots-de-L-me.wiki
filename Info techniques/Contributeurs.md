@@ -1,8 +1,5 @@
 # Contributeurs
 
-> Annexes › Infos techniques
-> Created by Mélodie KOUY on janv. 16, 2026
-
 # **Équipe principale**
 
 [TABLE]

@@ -1,8 +1,5 @@
 # Arborescence 3D
 
-> Annexes › Infos techniques
-> Created by Mélodie KOUY , last modified on janv. 16, 2026
-
 Indications pour se retrouver dans l’arborescence, ces fichiers sont accessibles depuis
 
 - Drive : [https://drive.google.com/drive/folders/12An3U9gjp6z5784C49tu\_\_0pdIoihRLa?usp=drive_link](https://drive.google.com/drive/folders/12An3U9gjp6z5784C49tu__0pdIoihRLa?usp=drive_link)
@@ -54,3 +51,11 @@ Note : plugin utilisé pour rig → advance squeletton, ainsi l’utilisation d�
 │ ├─ BCKP_Roches  
 │ ├─ Diorama_BCKP  
 ├─ palette_generale_mid_01.png (texture en gradient atlas pour la plupart des assets)
+
+---
+
+# Nomenclature des assets
+
+![image-20251001-144445.png](../00-attachments/5144580/13500419.png)
+
+---

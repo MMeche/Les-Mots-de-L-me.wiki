@@ -1,4 +1,4 @@
-# 04 - Introduction à l'antagoniste | L'Idée
+# 04 - Introduction de l'antagoniste | L'Idée
 
 > Game Design Document › [WIP] Environnement de jeu › Zones › Les vestiges plantaires | Pieds
 > Created by Mélodie KOUY , last modified on oct. 10, 2025

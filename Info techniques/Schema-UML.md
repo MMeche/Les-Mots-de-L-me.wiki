@@ -1,0 +1,8 @@
+# Schéma UML
+
+> Annexes
+> Created by Mélodie KOUY , last modified on sept. 27, 2025
+
+Le fichier du schéma est accessible depuis le repo et peut être modifié via [https://sourceforge.net/projects/violet/](https://sourceforge.net/projects/violet/)
+
+![image-20250923-003706.png](../00-attachments/7700486/7897100.png)
