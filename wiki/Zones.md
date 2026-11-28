@@ -5,10 +5,10 @@
 
 Afin d’atteindre son objectif principal, le joueur sera amené à explorer les différentes zones de l'île :
 
-- [Les vestiges plantaires \| Pieds](5996637.md)
-- [\[WIP\] Les sentiers porteurs \| Colonne vertébrale + torse](6062150.md)
-- [\[WIP\] Zone du Cœur](5963814.md)
-- [\[WIP\] Zone de la tête](5963832.md)
+- [Les vestiges plantaires \| Pieds](Les-vestiges-plantaires-Pieds)
+- [\[WIP\] Les sentiers porteurs \| Colonne vertébrale + torse](WIP-Les-sentiers-porteurs-Colonne-vertébrale-+-torse)
+- [\[WIP\] Zone du Cœur](WIP-Zone-du-Cœur)
+- [\[WIP\] Zone de la tête](WIP-Zone-de-la-tête)
 
 ![image-20250927-204537.png](attachments/12550169/12550184.png)
 

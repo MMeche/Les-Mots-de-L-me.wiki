@@ -23,7 +23,7 @@ Avec un portail, référence aux vaisseaux sanguins, qui mène vers le cœur.
 
 # Les PNJ
 
-- [\[WIP\] 2 - Lirape](18513929.md)
+- [\[WIP\] 2 - Lirape](WIP-2---Lirape)
 
 # \[WIP\] Assets
 

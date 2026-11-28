@@ -11,4 +11,4 @@
 >
 > Il en naquit un amalgame d'esprit terrifiant dans \[…\]
 
-- Une fresque commune avec la stèle [11 - Boss du cœur \| La grande catastrophe](5963941.md)
+- Une fresque commune avec la stèle [11 - Boss du cœur \| La grande catastrophe](11---Boss-du-cœur-La-grande-catastrophe)

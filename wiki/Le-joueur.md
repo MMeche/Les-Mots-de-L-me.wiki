@@ -24,11 +24,11 @@ Après un millénaire de sommeil léthargique, trois esprits, vierges de tout so
 
 ## Qui sont ces trois esprits ?
 
-1 : [\[WIP\] Ruetcetorp](14516304.md)
+1 : [\[WIP\] Ruetcetorp](WIP-Ruetcetorp)
 
-2 : [\[WIP\] Eihcrana](14549097.md)
+2 : [\[WIP\] Eihcrana](WIP-Eihcrana)
 
-3 : [\[WIP\] Le prototype de l'Axiome de Création](14516314.md)
+3 : [\[WIP\] Le prototype de l'Axiome de Création](WIP-Le-prototype-de-l'Axiome-de-Création)
 
 ![e993c4e0-4e54-4634-80d0-341e6cb6dd08.png](attachments/5046288/11075777.png)![8d5891fd-0566-4344-accb-60efea74991c.png](attachments/5046288/11075784.png)
 

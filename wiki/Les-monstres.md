@@ -5,7 +5,7 @@
 
 Des monstres vont attaquer le joueur lorsque celui-ci s’approche trop près.
 
-Le système de combat s’active lorsque le monstre entre en contact avec le personnage joueur. (voir [\[WIP\] Système de combat](3768343.md) )
+Le système de combat s’active lorsque le monstre entre en contact avec le personnage joueur. (voir [\[WIP\] Système de combat](WIP-Système-de-combat) )
 
 Lorsqu’un joueur vainc un monstre, il obtient de l’expérience. (voir [https://docs.google.com/spreadsheets/d/1NmuP1ArasnQFTpleJSAU2O9dx7T4G04AIIhVuGhOvok/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1NmuP1ArasnQFTpleJSAU2O9dx7T4G04AIIhVuGhOvok/edit?usp=sharing) )
 

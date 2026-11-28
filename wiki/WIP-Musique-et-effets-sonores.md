@@ -3,7 +3,7 @@
 > Tuto Jira › Game Design Document › [WIP] Environnement de jeu
 > Created by Mélodie KOUY , last modified on oct. 17, 2025
 
-# Veille de la [Les vestiges plantaires \| Pieds](5996637.md)
+# Veille de la [Les vestiges plantaires \| Pieds](Les-vestiges-plantaires-Pieds)
 
 Références proposées par [Vincent Gratton](https://uqat-magical-gang.atlassian.net/wiki/people/6347543adb32d9ce175d1ecf?ref=confluence)
 
@@ -38,7 +38,7 @@ Références proposées par [Vincent Gratton](https://uqat-magical-gang.atlassia
 
 ------------------------------------------------------------------------
 
-Affiner : [15.10.2025 - Update musique](15.10.2025---Update-musique_22020118.md)
+Affiner : [15.10.2025 - Update musique](15.10.2025---Update-musique)
 
 - Musique générale ~60 bpm
   - synth

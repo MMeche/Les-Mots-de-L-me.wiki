@@ -6,4 +6,4 @@
 L’interaction avec des créatures pacifistes permet d’obtenir :
 
 - De nouveaux éléments du Lore
-- Des [\[WIP\] Objets](12746850.md), à travers des quêtes annexes
+- Des [\[WIP\] Objets](WIP-Objets), à travers des quêtes annexes

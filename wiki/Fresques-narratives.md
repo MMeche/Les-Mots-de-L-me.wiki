@@ -3,7 +3,7 @@
 > Tuto Jira › Game Design Document › [WIP] Environnement de jeu › [WIP] Musique et effets sonores
 > Created by Mélodie KOUY on oct. 17, 2025
 
-Une voix va lire le texte des [Stèles](5996596.md) pour renforcer l’immersion.
+Une voix va lire le texte des [Stèles](Stèles) pour renforcer l’immersion.
 
 # Les doubleurs potentiels
 

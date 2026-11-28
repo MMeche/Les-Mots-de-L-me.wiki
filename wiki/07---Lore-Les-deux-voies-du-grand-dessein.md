@@ -5,7 +5,7 @@
 
 # Déroulement
 
-- Explication des deux groupes, voir le 1er paragraphe de [Les Géants](5046297.md#Deux-groupes)
+- Explication des deux groupes, voir le 1er paragraphe de [Les Géants](Les-Géants#Deux-groupes)
 
 > \[...\] l'accomplissement de l'Idée. De leur réunion, deux voies, deux Axiomes furent façonnées. Là où certains imaginaient par leur plus fins mots et leur logique, reproduire et perfectionner artificiellement un Primogène, les autres ne voyaient qu'une réponse au Dessein : celle d'unir tous les Grands Esthètes en un seul être, un être grandiose aux multiples pensées et aux mots infinis. \[…\]
 

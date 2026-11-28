@@ -27,7 +27,7 @@ Pour plus de détail sur le lore, voir la page [https://uqat-magical-gang.atlass
 
 Pour cela, les joueurs devront trouver les 13 stèles principales qui sont disséminées un peu partout dans l'île.
 
-Voir [Stèles](5996596.md#St%C3%A8les-principales)
+Voir [Stèles](Stèles#St%C3%A8les-principales)
 
 ## Reward
 
@@ -39,8 +39,8 @@ Voir [https://uqat-magical-gang.atlassian.net/wiki/x/AoCr](https://uqat-magical-
 
 # ![(étoile bleue)](https://uqat-magical-gang.atlassian.net/wiki/s/665634907/6452/4c0c619d9ae0a03b12c641d7b99925ec7bf44ea4/_/images/icons/emoticons/72/1f3af.png) \[WIP\] OCR annexes
 
-- Explorer les différentes [Zones](Zones_12550169.md)
-- Découvrir des [Stèles](5996596.md) annexes
-- Trouver des [\[WIP\] Objets](12746850.md)
-- Affronter [Les monstres](Les-monstres_12746766.md)
+- Explorer les différentes [Zones](Zones)
+- Découvrir des [Stèles](Stèles) annexes
+- Trouver des [\[WIP\] Objets](WIP-Objets)
+- Affronter [Les monstres](Les-monstres)
 - Améliorer ses statistiques pour développer de nouvelles compétences (voir [https://uqat-magical-gang.atlassian.net/wiki/pages/resumedraft.action?draftId=12746904&draftShareId=cec338fc-44fe-4f88-b7ac-c0d3bf078a68&atlOrigin=eyJpIjoiZDA4YTU2NzBiNDgyNGE5ZWI0OTU3OWY4Y2M0ZGMzYTQiLCJwIjoiYyJ9](https://uqat-magical-gang.atlassian.net/wiki/pages/resumedraft.action?draftId=12746904&draftShareId=cec338fc-44fe-4f88-b7ac-c0d3bf078a68&atlOrigin=eyJpIjoiZDA4YTU2NzBiNDgyNGE5ZWI0OTU3OWY4Y2M0ZGMzYTQiLCJwIjoiYyJ9) )

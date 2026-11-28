@@ -3,7 +3,7 @@
 > Tuto Jira › Game Design Document › Objectifs de jeu
 > Created by Mélodie KOUY on sept. 27, 2025
 
-Plusieurs choix se présentent au joueur pour traiter [\[WIP\] La Grande Conscience](10289189.md)
+Plusieurs choix se présentent au joueur pour traiter [\[WIP\] La Grande Conscience](WIP-La-Grande-Conscience)
 
 # Détruire la Grande Conscience
 

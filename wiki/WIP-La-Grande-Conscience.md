@@ -8,15 +8,15 @@ La Grande Conscience est le résultat d’une expérimentation passée des Géan
 Depuis, elle est devenue l'île sur laquelle se trouve notre joueur.
 
 Pour en savoir plus sur la naissance de la Grande Conscience,  
-se référer à la page [Les Géants](5046297.md)
+se référer à la page [Les Géants](Les-Géants)
 
 ![MG-ile_geant.png](attachments/10289189/10387543.png)
 
 # Déroulement
 
-## [Les vestiges plantaires \| Pieds](5996637.md)
+## [Les vestiges plantaires \| Pieds](Les-vestiges-plantaires-Pieds)
 
-Lorsque les personnages du joueur sortent de cette zone, la conscience se réveille et essaie de les attraper (cf. [01 - Initiation au combat \| La magie de la voix : Enuncia](6062170.md)).
+Lorsque les personnages du joueur sortent de cette zone, la conscience se réveille et essaie de les attraper (cf. [01 - Initiation au combat \| La magie de la voix : Enuncia](01---Initiation-au-combat-La-magie-de-la-voix-Enuncia)).
 
 Au début du jeu, la conscience est balbutiante, elle cherche machinalement à faire réintégrer les esprits dans son amalgame en lissant les personnalités/individualités que les joueurs bâtissent. Elle n'est pas particulièrement virulente, comme un peu endormie.
 

@@ -3,7 +3,7 @@
 > Tuto Jira › Game Design Document › Le joueur
 > Created by Mélodie KOUY , last modified on oct. 05, 2025
 
-La liste des contrôles clavier est disponible sur [Contrôles d'un joueur](14581804.md)
+La liste des contrôles clavier est disponible sur [Contrôles d'un joueur](Contrôles-d'un-joueur)
 
 # Action Hors Combat
 
@@ -19,4 +19,4 @@ La liste des contrôles clavier est disponible sur [Contrôles d'un joueur](1458
 
 Pour la liste des mini jeux de combat, leur fonctionnement et leur inspiration voir
 
-[\[WIP\] Système de combat](3768343.md)
+[\[WIP\] Système de combat](WIP-Système-de-combat)

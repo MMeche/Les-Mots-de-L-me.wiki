@@ -14,7 +14,7 @@ Lorsqu’on les découvre pour la 1re fois, on obtient :
 
 L’ordre d’apparition des stèles ne correspond pas à l’ordre narratif : l’objectif est de laisser les joueurs se faire des idées et leurs propres interprétations au fur et à mesure du jeu.
 
-Il est possible d’accéder aux informations des stèles déjà visitées via le [\[WIP\] Journal d'objectif](12746915.md).
+Il est possible d’accéder aux informations des stèles déjà visitées via le [\[WIP\] Journal d'objectif](WIP-Journal-d'objectif).
 
 ![image-20250927-205720.png](attachments/5996596/11075652.png)![image-20251003-222923.png](attachments/5996596/15892481.png)
 
@@ -60,7 +60,7 @@ Les doubleurs potentiels :
 - Charles Mussotte
 - Cedrick Boudreau
 
-Note : penser à les intégrer dans [Infos techniques](Infos-techniques_5144580.md)
+Note : penser à les intégrer dans [Infos techniques](Infos-techniques)
 
 # \[WIP\] Stèles annexes
 

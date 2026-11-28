@@ -45,17 +45,17 @@ Par ordre de priorité
 
 ## Stèles dans l’ordre narratif
 
-[03 - Introduction au lore \| Le Géant Restant](5931091.md)
+[03 - Introduction au lore \| Le Géant Restant](03---Introduction-au-lore-Le-Géant-Restant)
 
-[01 - Initiation au combat \| La magie de la voix : Enuncia](6062170.md)
+[01 - Initiation au combat \| La magie de la voix : Enuncia](01---Initiation-au-combat-La-magie-de-la-voix-Enuncia)
 
-[04 - Introduction à l'antagoniste \| L'Idée](5963876.md)
+[04 - Introduction à l'antagoniste \| L'Idée](04---Introduction-à-l'antagoniste-L'Idée)
 
-[02 - Végétation hostile \| Évolution de la Grande Conscience](5963866.md)
+[02 - Végétation hostile \| Évolution de la Grande Conscience](02---Végétation-hostile-Évolution-de-la-Grande-Conscience)
 
 ## Monstres présents
 
-- [01 - Nonassara](01---Nonassara_12746793.md)
-- [02 - Vaterion](02---Vaterion_12681231.md)
-- [03 -](03--_12550226.md)
-- [04 - Boss du pied](04---Boss-du-pied_12681247.md)
+- [01 - Nonassara](01---Nonassara)
+- [02 - Vaterion](02---Vaterion)
+- [03 -](03)
+- [04 - Boss du pied](04---Boss-du-pied)
