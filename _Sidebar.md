@@ -46,9 +46,13 @@
 
 - [Organiser des playtests à l'UQAT](Organiser-des-playtests-à-l'UQAT)
 - [Arborescence 3D](Arborescence-3D)
-- [Contributeurs](Contributeurs)
-
 </details>
 
+<details><summary> Crédits </summary>
+- [Équipe principale](Credits/01-Main.md)
+- [In game](Credits/02-In_game.md)
+- [Communication](Credits/03-Communication.md)
+- [Scénographie](Credits/04-Scenographie.md)
+</details>
 - [Ressources de Thomas](Ressources-de-Thomas)
 - [Schéma UML](Schéma-UML)
