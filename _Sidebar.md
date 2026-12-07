@@ -2,7 +2,7 @@
 
 ### Game Design Document
 
-<details><summary>[Objectifs de jeu](./Game_Design_Document/01 - Objectifs de jeu/Objectifs-de-jeu.md)</summary>
+<details><summary>Objectifs de jeu</summary>
 
 - [Inspirations](Inspirations)
 - [\[WIP\] Les fins possibles](WIP-Les-fins-possibles)
@@ -36,10 +36,9 @@
 
 <details><summary>[Charte graphique](Charte-graphique)</summary>
 
-- [Magical Gang](Magical-Gang)
+- [Magical Gang](Charte graphique/Magical-Gang)
 
 </details>
-
 
 ### [Annexes](Annexes)
 
