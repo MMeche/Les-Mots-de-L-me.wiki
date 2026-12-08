@@ -1,5 +1,5 @@
 # Table
-Les racines et les motifs sur la nappe ont été réalisés par 
+Les racines et les motifs sur la nappe ont été réalisés par l'équipe principale
 
 | Nom                                | Tâche                          | Période            |
 | ---------------------------------- | ------------------------------ | ------------------ |
@@ -7,12 +7,6 @@ Les racines et les motifs sur la nappe ont été réalisés par
 | UQAT - Service d'approvisionnement | Création de la table           | Session hiver 2026 |
 # Main du Géant Restant
 Réalisée en grande partie par Cassiopée CHABOT
-
-| Nom                                                           | Tâche | Période |
-| ------------------------------------------------------------- | ----- | ------- |
-| Sébastien Ouellette et le département d'Arts Visuels du CÉGEP |       |         |
-|                                                               |       |         |
-
 
 ---
 # Représentation
