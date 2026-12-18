@@ -11,4 +11,4 @@
 
 - Combat de boss pour sortir de la zone. voir [04 - Boss du pied](04---Boss-du-pied)
 
-![image-20250928-215515.png](../../../00-attachments/5963876/11174094.png)
+![image-20250928-215515.png](00-attachments/5963876/11174094.png)

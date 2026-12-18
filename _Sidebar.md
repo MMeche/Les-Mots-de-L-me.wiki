@@ -1,14 +1,14 @@
 **[🏠 Accueil](Home)**
 
-### Game Design Document
+## Game Design Document
 
-<details><summary>Objectifs de jeu</summary>
+### [Objectifs-de-jeu](Game_Design_Document/01%20-%20Objectifs%20de%20jeu/Objectifs-de-jeu.md)
+- [Inspirations](Game_Design_Document/01%20-%20Objectifs%20de%20jeu/Inspirations.md)
 
-- [Inspirations](Inspirations)
+---
 - [\[WIP\] Les fins possibles](WIP-Les-fins-possibles)
 - [\[WIP\] Problématique de recherche création](WIP-Problématique-de-recherche-création)
 
-</details>
 
 <details><summary>[\[WIP\] Environnement de jeu](WIP-Environnement-de-jeu)</summary>
 
@@ -40,19 +40,9 @@
 
 </details>
 
-### [Annexes](Annexes)
-
-<details><summary>[Infos techniques](Infos-techniques)</summary>
-
-- [Organiser des playtests à l'UQAT](Organiser-des-playtests-à-l'UQAT)
-- [Arborescence 3D](Arborescence-3D)
-</details>
-
-<details><summary> Crédits </summary>
-- [Équipe principale](Credits/01-Main.md)
-- [In game](Credits/02-In_game.md)
+### Crédits
+- [Equipe fondatrice](Credits/01-Main.md)
+- [Développement du jeu](Credits/02-In_game.md)
 - [Communication](Credits/03-Communication.md)
 - [Scénographie](Credits/04-Scenographie.md)
-</details>
-- [Ressources de Thomas](Ressources-de-Thomas)
-- [Schéma UML](Schéma-UML)
+- [Remerciements](Credits/05-Supervision.md)

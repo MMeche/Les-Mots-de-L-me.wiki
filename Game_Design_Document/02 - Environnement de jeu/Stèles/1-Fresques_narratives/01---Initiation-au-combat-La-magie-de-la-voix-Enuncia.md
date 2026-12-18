@@ -5,7 +5,7 @@
 
 But : initier le joueur au système de combat
 
-![image-20251112-192335.png](../../../00-attachments/6062170/35094566.png)
+![image-20251112-192335.png](00-attachments/6062170/35094566.png)
 
 # Déroulement
 
@@ -16,4 +16,4 @@ But : initier le joueur au système de combat
 - Lecture interrompue par le réveil de la conscience qui essaie d’attraper les personnages du joueur
 - Premier combat → tuto de combat (présentation des mécaniques de gameplay)
 
-![image-20250928-202411.png](../../../00-attachments/6062170/11239606.png)
+![image-20250928-202411.png](00-attachments/6062170/11239606.png)

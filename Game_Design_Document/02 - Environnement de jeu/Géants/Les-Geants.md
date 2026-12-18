@@ -1,8 +1,5 @@
 # Les Géants
 
-> Game Design Document › [WIP] Environnement de jeu
-> Created by Mélodie KOUY , last modified on oct. 02, 2025
-
 Autres termes pour qualifier les géants :
 
 - Les Primogènes
