@@ -50,4 +50,4 @@ Texte à transmettre : [https://docs.google.com/document/d/1Hl-IWopzjH64rZJDVIno
 [https://youtu.be/VMPru5JEyn4?si=0MCIjiTzbNBuyZ1w&t=525](https://youtu.be/VMPru5JEyn4?si=0MCIjiTzbNBuyZ1w&t=525)
 
 
-[[02-Fresques_annexes|Game_Design_Document/02%20-%20Environnement%20de%20jeu/Stèles/02-Fresques_annexes]]
+[[02 Fresques annexes|02-Fresques_annexes]]

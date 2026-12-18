@@ -2,8 +2,8 @@
 
 ## Game Design Document
 
-### [[Objectifs-de-jeu|Game_Design_Document/01-Objectifs_de_jeu/Objectifs-de-jeu]]
-- [[Inspirations|Game_Design_Document/01-Objectifs_de_jeu/Inspirations]]
+### [[Objectifs de jeu|Objectifs-de-jeu]]
+- [[Inspirations|Inspirations]]
 
 [[Objectifs-de-jeu|Game_Design_Document/01-Objectifs_de_jeu/Objectifs-de-jeu]]
 [[Game_Design_Document/01-Objectifs_de_jeu/Objectifs-de-jeu|Objectifs-de-jeu]]
@@ -46,7 +46,7 @@
 🟩🟩🟩 -->
 ### Crédits
 - [Equipe fondatrice](Credits/01-Main)
-- [[Développement du jeu|Credits/02-In_game]]
-- [[Communication|Credits/03-Communication]]
-- [[Scénographie|Credits/04-Scenographie]]
-- [[Remerciements|Credits/05-Supervision]]
+- [[02 In game|02-In_game]]
+- [[03 Communication|03-Communication]]
+- [[04 Scenographie|04-Scenographie]]
+- [[05 Supervision|05-Supervision]]

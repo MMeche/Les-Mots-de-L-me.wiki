@@ -47,7 +47,7 @@ Par ordre de priorité
 
 [03 - Introduction au lore \| Le Géant Restant](03---Introduction-au-lore-Le-Géant-Restant)
 
-[[01 - Initiation au combat \| La magie de la voix : Enuncia|Game_Design_Document/02%20-%20Environnement%20de%20jeu/Stèles/1-Fresques_narratives/01---Initiation-au-combat-La-magie-de-la-voix-Enuncia]]
+[[01   Initiation au combat La magie de la voix Enuncia|01---Initiation-au-combat-La-magie-de-la-voix-Enuncia]]
 
 [04 - Introduction à l'antagoniste \| L'Idée](04---Introduction-à-l'antagoniste-L'Idée)
 
