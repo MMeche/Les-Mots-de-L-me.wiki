@@ -33,7 +33,8 @@ Voir [WIP-Les-fins-possibles](Game_Design_Document/01%20-%20Objectifs%20de%20jeu
 # ![(étoile bleue)](https://uqat-magical-gang.atlassian.net/wiki/s/665634907/6452/4c0c619d9ae0a03b12c641d7b99925ec7bf44ea4/_/images/icons/emoticons/72/1f3af.png) \[WIP\] OCR annexes
 
 - Explorer les différentes [Zones](Game_Design_Document/02%20-%20Environnement%20de%20jeu/Zones/00-Zones.md)
-- Découvrir des  annexes
-- Trouver des [\[WIP\] Objets](WIP-Objets)
-- Affronter [Les monstres](Les-monstres)
-- Améliorer ses statistiques pour développer de nouvelles compétences (voir [https://uqat-magical-gang.atlassian.net/wiki/pages/resumedraft.action?draftId=12746904&draftShareId=cec338fc-44fe-4f88-b7ac-c0d3bf078a68&atlOrigin=eyJpIjoiZDA4YTU2NzBiNDgyNGE5ZWI0OTU3OWY4Y2M0ZGMzYTQiLCJwIjoiYyJ9](https://uqat-magical-gang.atlassian.net/wiki/pages/resumedraft.action?draftId=12746904&draftShareId=cec338fc-44fe-4f88-b7ac-c0d3bf078a68&atlOrigin=eyJpIjoiZDA4YTU2NzBiNDgyNGE5ZWI0OTU3OWY4Y2M0ZGMzYTQiLCJwIjoiYyJ9) )
+- Découvrir des [fresques annexes](Game_Design_Document/02%20-%20Environnement%20de%20jeu/Stèles/02-Fresques_annexes.md)
+- Trouver des [WIP-Objets](Game_Design_Document/02%20-%20Environnement%20de%20jeu/Objets/WIP-Objets.md)
+- Affronter [Les-monstres](Game_Design_Document/02%20-%20Environnement%20de%20jeu/Monstres/Les-monstres.md)
+- Améliorer ses statistiques pour développer de nouvelles compétences 
+	cf. [WIP-Statistiques-et-competences](Game_Design_Document/03%20-%20Le%20joueur/WIP-Statistiques-et-competences.md)
