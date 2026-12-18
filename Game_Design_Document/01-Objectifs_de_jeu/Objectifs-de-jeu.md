@@ -26,7 +26,7 @@ Pour cela, les joueurs devront trouver les 13 [[fresques narratives|Game_Design_
 ## Reward
 
 À partir de ces informations, le joueur sera amené à faire des choix pour déterminer la fin du jeu.
-Voir [[WIP-Les-fins-possibles|Game_Design_Document/01%20-%20Objectifs%20de%20jeu/WIP-Les-fins-possibles]].
+Voir [[WIP-Les-fins-possibles|Game_Design_Document/01-Objectifs_de_jeu/WIP-Les-fins-possibles]].
 
 ------------------------------------------------------------------------
 

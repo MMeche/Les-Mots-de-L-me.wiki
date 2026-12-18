@@ -2,12 +2,12 @@
 
 ## Game Design Document
 
-### [[Objectifs-de-jeu|Game_Design_Document/01%20-%20Objectifs%20de%20jeu/Objectifs-de-jeu]]
-- [[Inspirations|Game_Design_Document/01%20-%20Objectifs%20de%20jeu/Inspirations]]
+### [[Objectifs-de-jeu|Game_Design_Document/01-Objectifs_de_jeu/Objectifs-de-jeu]]
+- [[Inspirations|Game_Design_Document/01-Objectifs_de_jeu/Inspirations]]
 
 <!-- 🟩🟩🟩 --
 ---
-- [\[WIP\] Les fins possibles](WIP-Les-fins-possibles)
+- [\[WIP\] Les fins possibles](Game_Design_Document/01-Objectifs_de_jeu/WIP-Les-fins-possibles.md)
 - [\[WIP\] Problématique de recherche création](WIP-Problématique-de-recherche-création)
 
 

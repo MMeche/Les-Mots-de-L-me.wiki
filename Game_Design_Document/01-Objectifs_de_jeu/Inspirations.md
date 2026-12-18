@@ -2,7 +2,7 @@
 
 Étant donné la nature de notre jeu, beaucoup de nos inspirations sont des RPG en tour par tour.
 
-![image-20250918-222235.png](Game_Design_Document/01%20-%20Objectifs%20de%20jeu/inspirations_de_jeux.png)
+![image-20250918-222235.png](Game_Design_Document/01-Objectifs_de_jeu/inspirations_de_jeux.png)
 
 # Claire Obscure et Persona 5 Royal
 La caméra et la navigation en dehors des combat est grandement inspiré de *Clair Obscure* et *Persona 5 Royal*. Ceux-ci permettent au joueur de se déplacer librement dans des niveaux linéaires où se trouvent des ennemis avec lesquels on entre en contact pour lancer le combat.
