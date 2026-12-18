@@ -4,6 +4,7 @@
 
 ### [[Objectifs-de-jeu|Game_Design_Document/01-Objectifs_de_jeu/Objectifs-de-jeu]]
 - [[Inspirations|Game_Design_Document/01-Objectifs_de_jeu/Inspirations]]
+[[Objectifs-de-jeu|Game_Design_Document/01-Objectifs_de_jeu/Objectifs-de-jeu]]
 
 <!-- 🟩🟩🟩 --
 ---
