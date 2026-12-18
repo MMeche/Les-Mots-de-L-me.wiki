@@ -2,8 +2,8 @@
 
 ## Game Design Document
 
-### [[Game_Design_Document/01 - Objectifs de jeu/Objectifs-de-jeu|Objectifs-de-jeu]]
-- [[Game_Design_Document/01 - Objectifs de jeu/Inspirations|Inspirations]]
+### [[Objectifs-de-jeu|Game_Design_Document/01 - Objectifs de jeu/Objectifs-de-jeu]]
+- [[Inspirations|Game_Design_Document/01 - Objectifs de jeu/Inspirations]]
 
 <!-- 🟩🟩🟩 --
 ---
