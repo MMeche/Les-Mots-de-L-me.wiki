@@ -7,7 +7,7 @@ En plus de ces stèles principales, on intègrerait des stèles moins importante
 - [[15|15]]
 
 ## Les mini-jeux
-- [[Mini jeu Argumentatif|Mini_jeu-Argumentatif]]
-- [[Mini jeu Lyrique|Mini_jeu-Lyrique]]
-- [[Mini jeu Narratif|Mini_jeu-Narratif]]
-- [[Mini jeu Poetique|Mini_jeu-Poetique]]
+- [[Mini_jeu-Argumentatif|Mini_jeu-Argumentatif]]
+- [[Mini_jeu-Lyrique|Mini_jeu-Lyrique]]
+- [[Mini_jeu-Narratif|Mini_jeu-Narratif]]
+- [[Mini_jeu-Poetique|Mini_jeu-Poetique]]

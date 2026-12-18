@@ -2,11 +2,8 @@
 
 ## Game Design Document
 
-### [[Objectifs de jeu|Objectifs-de-jeu]]
+### [[Objectifs-de-jeu|Objectifs-de-jeu]]
 - [[Inspirations|Inspirations]]
-
-[[Objectifs-de-jeu|Game_Design_Document/01-Objectifs_de_jeu/Objectifs-de-jeu]]
-[[Game_Design_Document/01-Objectifs_de_jeu/Objectifs-de-jeu|Objectifs-de-jeu]]
 
 <!-- 🟩🟩🟩 --
 ---
@@ -43,10 +40,13 @@
 - [Magical Gang](Charte graphique/Magical-Gang)
 
 </details>
-🟩🟩🟩 -->
-### Crédits
-- [Equipe fondatrice](Credits/01-Main)
-- [[02 In game|02-In_game]]
-- [[03 Communication|03-Communication]]
-- [[04 Scenographie|04-Scenographie]]
-- [[05 Supervision|05-Supervision]]
+---
+-->
+
+Crédits
+
+- [[Equipe fondateur|01-Main]]
+- [[Développement du jeu|02-In_game]]
+- [[Communication|03-Communication]]
+- [[Scénographie|04-Scenographie]]
+- [[Remerciements|05-Supervision]]

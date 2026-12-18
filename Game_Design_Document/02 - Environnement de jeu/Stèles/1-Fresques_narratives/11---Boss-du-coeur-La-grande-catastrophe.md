@@ -10,4 +10,4 @@
 > \[…\] fous les Primogènes. L'Axiome de Fusion, décida, en réponse, de mettre à exécution ses recherches. Unissant leurs Voix ils contraignirent tous les Grands Esthètes et le prototype à fondre en un corps encore plus gigantesque, torturé et difforme. \[…\] **Il en naquit un amalgame d'esprit terrifiant dans** un amalgame grotesque de corps. \[…\]
 
 - Combat de boss
-- “**Il en naquit un amalgame d'esprit terrifiant dans**” fait également parti de la stèle [[08   Lore L'effacement|08---Lore-L'effacement]]
+- “**Il en naquit un amalgame d'esprit terrifiant dans**” fait également parti de la stèle [[08 - Lore \| L'effacement|08---Lore-L'effacement]]

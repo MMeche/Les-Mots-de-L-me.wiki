@@ -18,23 +18,23 @@ L’objectif principal est d’en savoir plus sur les personnages que le joueur 
 
 > Ces personnages sont une conséquence d’une expérimentation du passé : une lutte entre deux groupes de géants qui souhaitaient créer une identité parfaite.
 
-Pour plus de détail sur le lore, voir la page des [[Les Geants|Les-Geants]]
+Pour plus de détail sur le lore, voir la page des [[Géants|Les-Geants]]
 ## Challenge
 
-Pour cela, les joueurs devront trouver les 13 [[01 Fresques narratives|01-Fresques_narratives]] qui sont disséminées un peu partout dans l'île sous forme de [[00 Steles|00-Steles]].
+Pour cela, les joueurs devront trouver les 13 [[fresques narratives|01-Fresques_narratives]] qui sont disséminées un peu partout dans l'île sous forme de [[stèles|00-Steles]].
 
 ## Reward
 
 À partir de ces informations, le joueur sera amené à faire des choix pour déterminer la fin du jeu.
-Voir [[WIP Les fins possibles|WIP-Les-fins-possibles]].
+Voir [[WIP-Les-fins-possibles|WIP-Les-fins-possibles]].
 
 ------------------------------------------------------------------------
 
 # ![(étoile bleue)](https://uqat-magical-gang.atlassian.net/wiki/s/665634907/6452/4c0c619d9ae0a03b12c641d7b99925ec7bf44ea4/_/images/icons/emoticons/72/1f3af.png) \[WIP\] OCR annexes
 
-- Explorer les différentes [[00 Zones|00-Zones]]
-- Découvrir des [[02 Fresques annexes|02-Fresques_annexes]]
-- Trouver des [[WIP Objets|WIP-Objets]]
-- Affronter [[Les monstres|Les-monstres]]
+- Explorer les différentes [[Zones|00-Zones]]
+- Découvrir des [[fresques annexes|02-Fresques_annexes]]
+- Trouver des [[WIP-Objets|WIP-Objets]]
+- Affronter [[Les-monstres|Les-monstres]]
 - Améliorer ses statistiques pour développer de nouvelles compétences 
-	cf. [[WIP Statistiques et competences|WIP-Statistiques-et-competences]]
+	cf. [[WIP-Statistiques-et-competences|WIP-Statistiques-et-competences]]
