@@ -2,9 +2,15 @@
 
 ## Game Design Document
 
-### [Objectifs-de-jeu](Game_Design_Document/01%20-%20Objectifs%20de%20jeu/Objectifs-de-jeu.md)
-- [Inspirations](Game_Design_Document/01%20-%20Objectifs%20de%20jeu/Inspirations.md)
+<details >
 
+<summary><a href="Game_Design_Document/01%20-%20Objectifs%20de%20jeu/Objectifs-de-jeu.md"><!-- HEAD -->Objectifs de jeu</a>
+
+</summary><!-- BLANK LINE BELOW -->
+
+- [Inspirations](Game_Design_Document/01%20-%20Objectifs%20de%20jeu/Inspirations.md)<br>
+
+</details><!-- 🟩🟩🟩 --
 ---
 - [\[WIP\] Les fins possibles](WIP-Les-fins-possibles)
 - [\[WIP\] Problématique de recherche création](WIP-Problématique-de-recherche-création)
@@ -46,3 +52,4 @@
 - [Communication](Credits/03-Communication.md)
 - [Scénographie](Credits/04-Scenographie.md)
 - [Remerciements](Credits/05-Supervision.md)
+🟩🟩🟩 -->
