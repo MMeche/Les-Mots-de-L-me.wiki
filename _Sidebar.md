@@ -40,11 +40,10 @@
 - [Magical Gang](Charte graphique/Magical-Gang)
 
 </details>
-
-### Crédits
-- [Equipe fondatrice](Credits/01-Main.md)
-- [Développement du jeu](Credits/02-In_game.md)
-- [Communication](Credits/03-Communication.md)
-- [Scénographie](Credits/04-Scenographie.md)
-- [Remerciements](Credits/05-Supervision.md)
 🟩🟩🟩 -->
+### Crédits
+- [Equipe fondatrice](Credits/01-Main)
+- [Développement du jeu](Credits/02-In_game)
+- [Communication](Credits/03-Communication)
+- [Scénographie](Credits/04-Scenographie)
+- [Remerciements](Credits/05-Supervision)
