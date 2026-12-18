@@ -18,23 +18,23 @@ L’objectif principal est d’en savoir plus sur les personnages que le joueur 
 
 > Ces personnages sont une conséquence d’une expérimentation du passé : une lutte entre deux groupes de géants qui souhaitaient créer une identité parfaite.
 
-Pour plus de détail sur le lore, voir la page des [Géants](Game_Design_Document/02%20-%20Environnement%20de%20jeu/Géants/Les-Geants)
+Pour plus de détail sur le lore, voir la page des [[Géants|Game_Design_Document/02%20-%20Environnement%20de%20jeu/Géants/Les-Geants]]
 ## Challenge
 
-Pour cela, les joueurs devront trouver les 13 [fresques narratives](Game_Design_Document/02%20-%20Environnement%20de%20jeu/Stèles/01-Fresques_narratives) qui sont disséminées un peu partout dans l'île sous forme de [stèles](Game_Design_Document/02%20-%20Environnement%20de%20jeu/Stèles/00-Steles).
+Pour cela, les joueurs devront trouver les 13 [[fresques narratives|Game_Design_Document/02%20-%20Environnement%20de%20jeu/Stèles/01-Fresques_narratives]] qui sont disséminées un peu partout dans l'île sous forme de [[stèles|Game_Design_Document/02%20-%20Environnement%20de%20jeu/Stèles/00-Steles]].
 
 ## Reward
 
 À partir de ces informations, le joueur sera amené à faire des choix pour déterminer la fin du jeu.
-Voir [WIP-Les-fins-possibles](Game_Design_Document/01%20-%20Objectifs%20de%20jeu/WIP-Les-fins-possibles).
+Voir [[WIP-Les-fins-possibles|Game_Design_Document/01%20-%20Objectifs%20de%20jeu/WIP-Les-fins-possibles]].
 
 ------------------------------------------------------------------------
 
 # ![(étoile bleue)](https://uqat-magical-gang.atlassian.net/wiki/s/665634907/6452/4c0c619d9ae0a03b12c641d7b99925ec7bf44ea4/_/images/icons/emoticons/72/1f3af.png) \[WIP\] OCR annexes
 
-- Explorer les différentes [Zones](Game_Design_Document/02%20-%20Environnement%20de%20jeu/Zones/00-Zones)
-- Découvrir des [fresques annexes](Game_Design_Document/02%20-%20Environnement%20de%20jeu/Stèles/02-Fresques_annexes)
-- Trouver des [WIP-Objets](Game_Design_Document/02%20-%20Environnement%20de%20jeu/Objets/WIP-Objets)
-- Affronter [Les-monstres](Game_Design_Document/02%20-%20Environnement%20de%20jeu/Monstres/Les-monstres)
+- Explorer les différentes [[Zones|Game_Design_Document/02%20-%20Environnement%20de%20jeu/Zones/00-Zones]]
+- Découvrir des [[fresques annexes|Game_Design_Document/02%20-%20Environnement%20de%20jeu/Stèles/02-Fresques_annexes]]
+- Trouver des [[WIP-Objets|Game_Design_Document/02%20-%20Environnement%20de%20jeu/Objets/WIP-Objets]]
+- Affronter [[Les-monstres|Game_Design_Document/02%20-%20Environnement%20de%20jeu/Monstres/Les-monstres]]
 - Améliorer ses statistiques pour développer de nouvelles compétences 
-	cf. [WIP-Statistiques-et-competences](Game_Design_Document/03%20-%20Le%20joueur/WIP-Statistiques-et-competences)
+	cf. [[WIP-Statistiques-et-competences|Game_Design_Document/03%20-%20Le%20joueur/WIP-Statistiques-et-competences]]

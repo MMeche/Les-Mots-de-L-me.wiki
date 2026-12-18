@@ -16,7 +16,7 @@ se référer à la page [Les Géants](Les-Géants)
 
 ## [Les vestiges plantaires \| Pieds](Les-vestiges-plantaires-Pieds)
 
-Lorsque les personnages du joueur sortent de cette zone, la conscience se réveille et essaie de les attraper (cf. [01 - Initiation au combat \| La magie de la voix : Enuncia](Game_Design_Document/02%20-%20Environnement%20de%20jeu/Stèles/1-Fresques_narratives/01---Initiation-au-combat-La-magie-de-la-voix-Enuncia)).
+Lorsque les personnages du joueur sortent de cette zone, la conscience se réveille et essaie de les attraper (cf. [[01 - Initiation au combat \| La magie de la voix : Enuncia|Game_Design_Document/02%20-%20Environnement%20de%20jeu/Stèles/1-Fresques_narratives/01---Initiation-au-combat-La-magie-de-la-voix-Enuncia]]).
 
 Au début du jeu, la conscience est balbutiante, elle cherche machinalement à faire réintégrer les esprits dans son amalgame en lissant les personnalités/individualités que les joueurs bâtissent. Elle n'est pas particulièrement virulente, comme un peu endormie.
 
