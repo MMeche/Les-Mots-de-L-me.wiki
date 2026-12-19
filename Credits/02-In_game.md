@@ -1,8 +1,9 @@
 # Level Designer
 
-| Nom                   | Tâche                                 | Période              |
-| --------------------- | ------------------------------------- | -------------------- |
-| Patrick MARTIN-DROLET | Conception du parcours de la 1re zone | Session automne 2025 |
+| Nom                   | Tâche                                                                       | Période              |
+| --------------------- | --------------------------------------------------------------------------- | -------------------- |
+| Patrick MARTIN-DROLET | Conception du parcours de la 1re zone                                       | Session automne 2025 |
+| Téo BEGUIN            | Renforcement du lien entre mécaniques du jeu et environnement d'exploration | 17 décembre 2026 -   |
 
 # Audio
 ## Musiques
