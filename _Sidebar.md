@@ -19,9 +19,9 @@
 - [Stèles](Stèles)
 - [Zones](Zones)
 - [[Les monstres|Les-monstres]]
-- [\[WIP\] Objets](WIP-Objets)
-- [\[WIP\] Musique et effets sonores](WIP-Musique-et-effets-sonores)
-- [PNJ](PNJ)
+- [\[WIP\] Objets](Game_Design_Document/02-Environnement_de_jeu/Objets/WIP-Objets.md)
+- [\[WIP\] Musique et effets sonores](Game_Design_Document/02-Environnement_de_jeu/Musique%20et%20effets%20sonores/WIP-Musique-et-effets-sonores.md)
+- [[PNJ|PNJ]]
 
 </details>
 

@@ -1,7 +1,7 @@
 # Environnement de jeu
 
 Notre jeu se divise en 4 [[zones|00-Zones]] :
-![](Game_Design_Document/02%20-%20Environnement%20de%20jeu/carte_du_jeu.png)
+![](Game_Design_Document/02-Environnement_de_jeu/carte_du_jeu.png)
 
 Pour passer à la prochaine zone, le joueur devra reconstituer des [[fresques narratives|01-Fresques_narratives]] en activant des [[stèles|00-Steles]] afin de reconstituer l'histoire des [[Geants|Les-Geants]].
 Prenez garde aux [[monstres|Les-monstres]], représentants de [[WIP-La-Grande-Conscience|WIP-La-Grande-Conscience]], qui vous bloqueront chemin.
