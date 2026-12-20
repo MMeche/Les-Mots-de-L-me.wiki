@@ -5,4 +5,4 @@ Chacune est associée à une fresque. Cette dernière se compose en deux catégo
 * [[Fresque narrative|01-Fresques_narratives]]
 * Fresque de mécanique de jeu
 
-![image-20250927-205720.png](../../../00-attachments/5996596/11075652.png)![image-20251003-222923.png](../../../00-attachments/5996596/15892481.png)
+![image-20250927-205720.png](Game_Design_Document/02-Environnement_de_jeu/02-Steles/concept_art-steles.png)![image-20251003-222923.png](Game_Design_Document/02-Environnement_de_jeu/02-Steles/moodboard-fresques.png)
