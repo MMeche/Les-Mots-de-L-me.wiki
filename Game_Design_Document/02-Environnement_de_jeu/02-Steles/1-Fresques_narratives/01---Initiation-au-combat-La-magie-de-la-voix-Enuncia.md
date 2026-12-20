@@ -1,8 +1,5 @@
 # 01 - Initiation au combat | La magie de la voix : Enuncia
 
-> Game Design Document › [WIP] Environnement de jeu › Zones › Les vestiges plantaires | Pieds
-> Created by Mélodie KOUY , last modified on nov. 13, 2025
-
 But : initier le joueur au système de combat
 
 ![image-20251112-192335.png](00-attachments/6062170/35094566.png)

@@ -1,8 +1,5 @@
 # [WIP] Les fins possibles
 
-> Game Design Document › Objectifs de jeu
-> Created by Mélodie KOUY on sept. 27, 2025
-
 Plusieurs choix se présentent au joueur pour traiter [\[WIP\] La Grande Conscience](Game_Design_Document/02-Environnement_de_jeu/03-Geants/WIP-La-Grande-Conscience.md)
 
 # Détruire la Grande Conscience

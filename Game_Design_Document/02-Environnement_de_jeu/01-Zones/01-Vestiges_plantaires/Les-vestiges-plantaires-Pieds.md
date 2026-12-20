@@ -1,7 +1,4 @@
-# Les vestiges plantaires | Pieds
-
-> Game Design Document › [WIP] Environnement de jeu › Zones
-> Created by Mélodie KOUY , last modified on nov. 11, 2025
+# Les vestiges plantaires
 
 Il s’agit de la 1re zone qu’explore notre joueur.
 

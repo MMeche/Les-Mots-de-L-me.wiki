@@ -1,8 +1,5 @@
 # [WIP] La Grande Conscience
 
-> Game Design Document › [WIP] Environnement de jeu › Les Géants
-> Created by Mélodie KOUY , last modified on févr. 07, 2026
-
 La Grande Conscience est le résultat d’une expérimentation passée des Géants.
 
 Depuis, elle est devenue l'île sur laquelle se trouve notre joueur.
@@ -14,7 +11,7 @@ se référer à la page [Les Géants](Les-Géants)
 
 # Déroulement
 
-## [[Les vestiges plantaires \| Pieds|Les-vestiges-plantaires-Pieds]]
+## [[Les vestiges plantaires|Les-vestiges-plantaires-Pieds]]
 
 Lorsque les personnages du joueur sortent de cette zone, la conscience se réveille et essaie de les attraper (cf. [[01 - Initiation au combat \| La magie de la voix : Enuncia|01---Initiation-au-combat-La-magie-de-la-voix-Enuncia]]).
 
