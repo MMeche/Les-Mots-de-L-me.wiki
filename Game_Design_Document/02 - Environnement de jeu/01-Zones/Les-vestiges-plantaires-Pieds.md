@@ -55,7 +55,7 @@ Par ordre de priorité
 
 ## Monstres présents
 
-- [01 - Nonassara](01---Nonassara)
-- [02 - Vaterion](02---Vaterion)
+- [[01 - Nonassara|01---Nonassara]]
+- [[02 - Vaterion|02---Vaterion]]
 - [03 -](03)
-- [04 - Boss du pied](04---Boss-du-pied)
+- [[04 - Boss du pied|04---Boss-du-pied]]

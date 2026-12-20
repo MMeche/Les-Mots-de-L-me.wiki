@@ -14,7 +14,7 @@ se référer à la page [Les Géants](Les-Géants)
 
 # Déroulement
 
-## [Les vestiges plantaires \| Pieds](Les-vestiges-plantaires-Pieds)
+## [[Les vestiges plantaires \| Pieds|Les-vestiges-plantaires-Pieds]]
 
 Lorsque les personnages du joueur sortent de cette zone, la conscience se réveille et essaie de les attraper (cf. [[01 - Initiation au combat \| La magie de la voix : Enuncia|01---Initiation-au-combat-La-magie-de-la-voix-Enuncia]]).
 

@@ -2,8 +2,10 @@
 
 ## Game Design Document
 
-### [[Objectifs de jeu|Objectifs-de-jeu]]
+### [[Objectifs de jeu|00-Objectifs-de-jeu]]
 - [[Inspirations|Inspirations]]
+
+### [[00-Environnement-de-jeu|00-Environnement-de-jeu]]
 
 <!-- 🟩🟩🟩 --
 ---
@@ -16,7 +18,7 @@
 - [Les Géants](Les-Géants)
 - [Stèles](Stèles)
 - [Zones](Zones)
-- [Les monstres](Les-monstres)
+- [[Les monstres|Les-monstres]]
 - [\[WIP\] Objets](WIP-Objets)
 - [\[WIP\] Musique et effets sonores](WIP-Musique-et-effets-sonores)
 - [PNJ](PNJ)

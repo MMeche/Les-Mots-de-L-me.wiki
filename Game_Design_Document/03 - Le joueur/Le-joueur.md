@@ -24,9 +24,9 @@ Après un millénaire de sommeil léthargique, trois esprits, vierges de tout so
 
 ## Qui sont ces trois esprits ?
 
-1 : [\[WIP\] Ruetcetorp](WIP-Ruetcetorp)
+1 : [\[WIP\] Ruetcetorp](Game_Design_Document/02%20-%20Environnement%20de%20jeu/03-Geants/WIP-Ruetcetorp.md)
 
-2 : [\[WIP\] Eihcrana](WIP-Eihcrana)
+2 : [\[WIP\] Eihcrana](Game_Design_Document/02%20-%20Environnement%20de%20jeu/03-Geants/WIP-Eihcrana.md)
 
 3 : [\[WIP\] Le prototype de l'Axiome de Création](WIP-Le-prototype-de-l'Axiome-de-Création)
 

@@ -3,7 +3,7 @@
 > Game Design Document › [WIP] Environnement de jeu
 > Created by Mélodie KOUY , last modified on oct. 17, 2025
 
-# Veille de la [Les vestiges plantaires \| Pieds](Les-vestiges-plantaires-Pieds)
+# Veille de la [[Les vestiges plantaires \| Pieds|Les-vestiges-plantaires-Pieds]]
 
 Références proposées par [Vincent Gratton](https://uqat-magical-gang.atlassian.net/wiki/people/6347543adb32d9ce175d1ecf?ref=confluence)
 
